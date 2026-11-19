@@ -1,8 +1,8 @@
 public class TestLibro {
     static void main() {
-        Libro libro1 = new Libro("Alvaro","libro1",1992);
+        Libro libro1 = new Libro("Alvaro","libro1",1990);
 
-        Libro libro2 = new Libro("Alvaro","libro1",1992);
+        Libro libro2 = new Libro("Alvaro","libro1",1990);
 
         System.out.println(libro1==libro2);
 

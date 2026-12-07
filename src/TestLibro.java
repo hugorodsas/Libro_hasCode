@@ -1,5 +1,6 @@
 public class TestLibro {
     static void main() {
+        //Creamos los libros y usamos el equals
         Libro libro1 = new Libro("Alvaro","libro1",1990);
 
         Libro libro2 = new Libro("Alvaro","libro1",1990);

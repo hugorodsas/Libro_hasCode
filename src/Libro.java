@@ -1,6 +1,7 @@
 import java.util.Objects;
 
 public class Libro {
+    //Creamos las variables, los constructores y los getters y los setters
     private String titulo, autor;
     private int anio;
 
@@ -33,7 +34,7 @@ public class Libro {
     public void setAnio(int anio) {
         this.anio = anio;
     }
-
+    //Creamos los metodos toString, equals y hashCode
     @Override
     public String toString() {
         return "Libro{" +
